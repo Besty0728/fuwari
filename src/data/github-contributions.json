@@ -2,44 +2,9 @@
   "username": "Besty0728",
   "name": "Betsy",
   "avatarUrl": "https://avatars.githubusercontent.com/u/199687402?u=4e415a6ca01129238abe3bec6dbb79c3436c6e05&v=4",
-  "total": 2231,
-  "updatedAt": "2026-11-28T22:22:17.094Z",
+  "total": 2241,
+  "updatedAt": "2026-11-29T22:27:40.300Z",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1859,6 +1824,11 @@
       "date": "2026-11-28",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 10,
+      "level": 1
     }
   ]
 }
