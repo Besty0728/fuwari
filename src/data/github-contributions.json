@@ -3,7 +3,7 @@
   "name": "Betsy",
   "avatarUrl": "https://avatars.githubusercontent.com/u/199687402?u=4e415a6ca01129238abe3bec6dbb79c3436c6e05&v=4",
   "total": 2247,
-  "updatedAt": "2026-12-02T13:33:13.276Z",
+  "updatedAt": "2026-12-03T17:48:47.291Z",
   "days": [
     {
       "date": "2025-11-30",
@@ -1842,6 +1842,11 @@
     },
     {
       "date": "2026-12-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
