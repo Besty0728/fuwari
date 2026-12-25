@@ -2,8 +2,8 @@
   "username": "Besty0728",
   "name": "Betsy",
   "avatarUrl": "https://avatars.githubusercontent.com/u/199687402?u=4e415a6ca01129238abe3bec6dbb79c3436c6e05&v=4",
-  "total": 2359,
-  "updatedAt": "2026-12-24T21:00:16.644Z",
+  "total": 2361,
+  "updatedAt": "2026-12-25T21:05:54.368Z",
   "days": [
     {
       "date": "2025-12-21",
@@ -1848,6 +1848,11 @@
     {
       "date": "2026-12-24",
       "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 2,
       "level": 1
     }
   ]
