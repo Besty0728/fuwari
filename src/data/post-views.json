@@ -1,94 +1,102 @@
 [
-	{
-		"slug": "claudecode_beautify",
-		"views": 4062
-	},
-	{
-		"slug": "unityskills",
-		"views": 1960
-	},
-	{
-		"slug": "deepwiki-unityskills",
-		"views": 1582
-	},
-	{
-		"slug": "ai-studio-zhcn",
-		"views": 1249
-	},
-	{
-		"slug": "unitymr-spatial-anchor",
-		"views": 518
-	},
-	{
-		"slug": "unity-mcp",
-		"views": 509
-	},
-	{
-		"slug": "openwebuieoai",
-		"views": 420
-	},
-	{
-		"slug": "antigravity-login",
-		"views": 352
-	},
-	{
-		"slug": "claudecode",
-		"views": 340
-	},
-	{
-		"slug": "rider-visualstudio-zhcn",
-		"views": 318
-	},
-	{
-		"slug": "geminiclimanager",
-		"views": 302
-	},
-	{
-		"slug": "imagebed-cors",
-		"views": 283
-	},
-	{
-		"slug": "userz-e",
-		"views": 267
-	},
-	{
-		"slug": "claudecode_install_proxy",
-		"views": 260
-	},
-	{
-		"slug": "openwebui-responses",
-		"views": 246
-	},
-	{
-		"slug": "unity-openweatherapi",
-		"views": 235
-	},
-	{
-		"slug": "github-1",
-		"views": 225
-	},
-	{
-		"slug": "unity-module",
-		"views": 188
-	},
-	{
-		"slug": "openwebuinoserver",
-		"views": 158
-	},
-	{
-		"slug": "openwebui",
-		"views": 154
-	},
-	{
-		"slug": "gemini-balance-docker",
-		"views": 152
-	},
-	{
-		"slug": "windows-powertoys",
-		"views": 140
-	},
-	{
-		"slug": "openwebui-base-image",
-		"views": 119
-	}
+  {
+    "slug": "unity-mcp",
+    "views": 565
+  },
+  {
+    "slug": "openwebuieoai",
+    "views": 450
+  },
+  {
+    "slug": "antigravity-login",
+    "views": 433
+  },
+  {
+    "slug": "rider-visualstudio-zhcn",
+    "views": 389
+  },
+  {
+    "slug": "geminiclimanager",
+    "views": 361
+  },
+  {
+    "slug": "claudecode_install_proxy",
+    "views": 347
+  },
+  {
+    "slug": "imagebed-cors",
+    "views": 313
+  },
+  {
+    "slug": "userz-e",
+    "views": 290
+  },
+  {
+    "slug": "openwebui-responses",
+    "views": 280
+  },
+  {
+    "slug": "openwebui",
+    "views": 166
+  },
+  {
+    "slug": "jarvismr-codingplan",
+    "views": 0
+  },
+  {
+    "slug": "win-mac",
+    "views": 0
+  },
+  {
+    "slug": "ai-studio-zhcn",
+    "views": 0
+  },
+  {
+    "slug": "claudecode",
+    "views": 0
+  },
+  {
+    "slug": "claudecode_beautify",
+    "views": 0
+  },
+  {
+    "slug": "deepwiki-unityskills",
+    "views": 0
+  },
+  {
+    "slug": "gemini-balance-docker",
+    "views": 0
+  },
+  {
+    "slug": "github-1",
+    "views": 0
+  },
+  {
+    "slug": "openwebui-base-image",
+    "views": 0
+  },
+  {
+    "slug": "openwebuinoserver",
+    "views": 0
+  },
+  {
+    "slug": "unity-module",
+    "views": 0
+  },
+  {
+    "slug": "unity-openweatherapi",
+    "views": 0
+  },
+  {
+    "slug": "unitymr-spatial-anchor",
+    "views": 0
+  },
+  {
+    "slug": "unityskills",
+    "views": 0
+  },
+  {
+    "slug": "windows-powertoys",
+    "views": 0
+  }
 ]
