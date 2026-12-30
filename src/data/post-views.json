@@ -1,5 +1,25 @@
 [
   {
+    "slug": "claudecode_beautify",
+    "views": 7749
+  },
+  {
+    "slug": "unityskills",
+    "views": 3184
+  },
+  {
+    "slug": "deepwiki-unityskills",
+    "views": 2527
+  },
+  {
+    "slug": "ai-studio-zhcn",
+    "views": 1410
+  },
+  {
+    "slug": "unitymr-spatial-anchor",
+    "views": 781
+  },
+  {
     "slug": "unity-mcp",
     "views": 565
   },
@@ -9,7 +29,11 @@
   },
   {
     "slug": "antigravity-login",
-    "views": 433
+    "views": 435
+  },
+  {
+    "slug": "claudecode",
+    "views": 405
   },
   {
     "slug": "rider-visualstudio-zhcn",
@@ -18,6 +42,10 @@
   {
     "slug": "geminiclimanager",
     "views": 361
+  },
+  {
+    "slug": "windows-powertoys",
+    "views": 348
   },
   {
     "slug": "claudecode_install_proxy",
@@ -36,67 +64,39 @@
     "views": 280
   },
   {
+    "slug": "unity-openweatherapi",
+    "views": 278
+  },
+  {
+    "slug": "github-1",
+    "views": 247
+  },
+  {
+    "slug": "unity-module",
+    "views": 238
+  },
+  {
+    "slug": "win-mac",
+    "views": 182
+  },
+  {
+    "slug": "openwebuinoserver",
+    "views": 181
+  },
+  {
     "slug": "openwebui",
     "views": 166
   },
   {
-    "slug": "jarvismr-codingplan",
-    "views": 0
-  },
-  {
-    "slug": "win-mac",
-    "views": 0
-  },
-  {
-    "slug": "ai-studio-zhcn",
-    "views": 0
-  },
-  {
-    "slug": "claudecode",
-    "views": 0
-  },
-  {
-    "slug": "claudecode_beautify",
-    "views": 0
-  },
-  {
-    "slug": "deepwiki-unityskills",
-    "views": 0
-  },
-  {
     "slug": "gemini-balance-docker",
-    "views": 0
-  },
-  {
-    "slug": "github-1",
-    "views": 0
+    "views": 157
   },
   {
     "slug": "openwebui-base-image",
-    "views": 0
+    "views": 125
   },
   {
-    "slug": "openwebuinoserver",
-    "views": 0
-  },
-  {
-    "slug": "unity-module",
-    "views": 0
-  },
-  {
-    "slug": "unity-openweatherapi",
-    "views": 0
-  },
-  {
-    "slug": "unitymr-spatial-anchor",
-    "views": 0
-  },
-  {
-    "slug": "unityskills",
-    "views": 0
-  },
-  {
-    "slug": "windows-powertoys",
-    "views": 0
+    "slug": "jarvismr-codingplan",
+    "views": 67
   }
 ]
